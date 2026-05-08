@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">房间详情 - 云栖山舍</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="云栖山舍">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">云栖山舍</div>
+            <ul class="nav-links">
+                <li><a href="index.html">返回首页</a></li>
+                <li><a href="index.html#rooms">所有房型</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="detail-hero" id="detailHero">
+        <div class="container">
+            <h1 id="detailRoomName"></h1>
+            <p id="detailRoomSubtitle"></p>
+        </div>
+    </section>
+
+    <section class="detail-gallery">
+        <div class="container">
+            <h2 class="section-title">房间实拍</h2>
+            <div class="gallery-grid" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <section class="detail-info">
+        <div class="container">
+            <div class="info-layout">
+                <div class="info-main">
+                    <h2 class="section-title">房间介绍</h2>
+                    <p id="detailDesc" class="detail-desc"></p>
+
+                    <h3 style="margin-top:40px;color:var(--primary-color);">配套设施</h3>
+                    <ul class="amenity-list" id="amenityList"></ul>
+                </div>
+                <div class="info-sidebar">
+                    <div class="sidebar-card">
+                        <div class="sidebar-price">
+                            <span class="price" id="detailPrice"></span>/晚
+                        </div>
+                        <div class="sidebar-detail">
+                            <p><strong>面积：</strong><span id="detailSize"></span></p>
+                            <p><strong>床型：</strong><span id="detailBed"></span></p>
+                            <p><strong>景观：</strong><span id="detailView"></span></p>
+                            <p><strong>可住：</strong><span id="detailGuests"></span>人</p>
+                        </div>
+                        <a href="index.html?book=田园大床房" class="btn-primary" id="bookLink" style="display:block;text-align:center;">立即预订</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 云栖山舍 版权所有</p>
+        </div>
+    </footer>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+    <script src="js/room-data.js"></script>
+    <script src="js/room-detail.js"></script>
+</body>
+</html>

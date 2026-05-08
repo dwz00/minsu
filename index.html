@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>云栖山舍 - 温馨田园民宿</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="云栖山舍">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">云栖山舍</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#rooms">客房</a></li>
+                <li><a href="#attractions">周边景点</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <button class="mobile-menu-btn" aria-label="菜单">☰</button>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-slides" id="heroSlides"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>远离喧嚣，回归自然</h1>
+            <p>在云栖山舍，享受田园诗意生活</p>
+        </div>
+        <div class="hero-dots" id="heroDots"></div>
+    </section>
+
+    <section id="rooms" class="featured-rooms">
+        <div class="container">
+            <h2 class="section-title">精选房型</h2>
+            <div class="room-grid">
+                <div class="room-card">
+                    <div class="room-image" style="background: #d4c4b7;"></div>
+                    <div class="room-info">
+                        <h3>田园大床房</h3>
+                        <p>25平米 | 大床 | 花园景观</p>
+                        <div class="room-price">
+                            <span class="price">¥399</span>/晚
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html?room=田园大床房" class="btn-detail">房间详情</a>
+                            <button class="btn-primary book-btn" data-room="田园大床房">预订</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image" style="background: #c4b5a8;"></div>
+                    <div class="room-info">
+                        <h3>山景双床房</h3>
+                        <p>30平米 | 双床 | 山景阳台</p>
+                        <div class="room-price">
+                            <span class="price">¥499</span>/晚
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html?room=山景双床房" class="btn-detail">房间详情</a>
+                            <button class="btn-primary book-btn" data-room="山景双床房">预订</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="room-card">
+                    <div class="room-image" style="background: #b8a898;"></div>
+                    <div class="room-info">
+                        <h3>家庭套房</h3>
+                        <p>45平米 | 一大一小床 | 独立庭院</p>
+                        <div class="room-price">
+                            <span class="price">¥699</span>/晚
+                        </div>
+                        <div class="room-actions">
+                            <a href="room-detail.html?room=家庭套房" class="btn-detail">房间详情</a>
+                            <button class="btn-primary book-btn" data-room="家庭套房">预订</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="attractions" class="attractions">
+        <div class="container">
+            <h2 class="section-title">周边景点</h2>
+            <div class="attraction-grid" id="attractionGrid"></div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>云栖山舍坐落于青山绿水之间，是一处远离城市喧嚣的田园居所。我们致力于为每一位客人提供温馨舒适的住宿体验，让您在大自然的怀抱中放松身心。</p>
+                    <p>民宿由一栋百年老宅改造而成，保留了传统的木质结构和石砌墙面，同时配备了现代化的舒适设施。在这里，您可以清晨听鸟鸣醒来，傍晚看夕阳西下，感受真正的慢生活。</p>
+                </div>
+                <div class="about-image" style="background-color: #c9b8a8;">
+                    <span>民宿外观</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>地址</h4>
+                        <p>浙江省杭州市西湖区云栖竹径18号</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>电话</h4>
+                        <p>0571-8888-6666</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>邮箱</h4>
+                        <p>hello@yunqishanshe.com</p>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" name="name" placeholder="您的姓名" required>
+                    <input type="tel" name="phone" placeholder="联系电话" required>
+                    <input type="email" name="email" placeholder="电子邮箱">
+                    <textarea name="message" rows="4" placeholder="留言内容" required></textarea>
+                    <button type="submit" class="btn-primary">发送留言</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 云栖山舍 版权所有</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-btn booking-close">&times;</span>
+            <h3>提交预订咨询</h3>
+            <form id="bookingForm">
+                <p style="margin-bottom:15px;color:var(--text-light);" id="bookingRoomDisplay"></p>
+                <input type="hidden" name="room_name" id="bookingRoomName">
+                <input type="hidden" name="room_price" id="bookingRoomPrice">
+                <input type="text" name="guest_name" placeholder="您的姓名" required>
+                <input type="tel" name="guest_phone" placeholder="联系电话" required>
+                <div class="date-row">
+                    <div class="date-field">
+                        <label>入住日期</label>
+                        <input type="date" name="check_in" id="checkIn" required>
+                    </div>
+                    <div class="date-field">
+                        <label>退房日期</label>
+                        <input type="date" name="check_out" id="checkOut" required>
+                    </div>
+                </div>
+                <div class="price-summary">
+                    <div class="price-row">
+                        <span>单价</span>
+                        <span id="unitPrice">¥0</span>
+                    </div>
+                    <div class="price-row">
+                        <span>晚数</span>
+                        <span id="nightsCount">0 晚</span>
+                    </div>
+                    <div class="price-row total">
+                        <span>总价</span>
+                        <span id="totalPrice">¥0</span>
+                    </div>
+                </div>
+                <div id="dateConflictMsg" style="display:none;padding:10px;border-radius:8px;font-size:14px;"></div>
+                <button type="submit" class="btn-primary" id="bookingSubmitBtn">提交预订</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="attractionModal">
+        <div class="modal-content attraction-modal-content">
+            <span class="close-btn attr-close">&times;</span>
+            <div id="attractionModalBody"></div>
+        </div>
+    </div>
+
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js');
+            });
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/room-data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

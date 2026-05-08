@@ -1,0 +1,18 @@
+{
+    "name": "云栖山舍",
+    "short_name": "云栖山舍",
+    "description": "温馨田园民宿 - 远离喧嚣，回归自然",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#faf8f5",
+    "theme_color": "#8b7355",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any maskable"
+        }
+    ]
+}
